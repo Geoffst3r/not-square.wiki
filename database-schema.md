@@ -16,8 +16,10 @@
 | time | datetime | not null |
 | title | string | not null, max character length: 255 |
 | body | text | not null |
+| userId | integer | not null, foreign key |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
+* `userId` references `users` table
 
 ## `RSVPs`
 | column name | data type | details |
